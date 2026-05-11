@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akshay Suthar | Portfolio</title>
+    <meta name="description" content="Portfolio of Akshay Suthar, Computer (ICT) Engineer and Web Developer.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Phosphor Icons (Modern icons) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <span class="loader-logo">AS.</span>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+
+    <!-- Scroll Progress -->
+    <div id="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-content">
+            <a href="#hero" class="logo">AS.</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="mobile-menu-btn" aria-label="Toggle menu">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div id="particles-js"></div>
+            <div class="hero-content fade-in-up">
+                <div class="hero-text">
+                    <p class="greeting">Hello, I'm</p>
+                    <h1 class="name gradient-text">Akshay Suthar</h1>
+                    <h2 class="title">Computer (ICT) Engineer <span class="highlight">|</span> Python & Web Developer
+                    </h2>
+                    <p class="tagline">"Passionate about building practical solutions using modern technologies."</p>
+
+                    <div class="cta-buttons">
+                        <a href="#projects" class="btn btn-primary">View Projects <i class="ph ph-arrow-right"></i></a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                        <a href="akshaysresume.pdf" download class="btn btn-secondary"><i class="ph ph-download-simple"></i> Download Resume</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <!-- Using local image -->
+                        <img src="image/p2.jpeg" alt="Akshay Suthar" class="profile-img">
+                        <div class="glow-effect"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <canvas id="three-canvas"></canvas>
+            <div class="section-container reveal about-container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <p class="about-text">
+                        I am a dedicated Computer (ICT) Engineering student with hands-on experience in web development
+                        and software programming. Passionate about learning modern technologies, I strive to build
+                        practical, efficient solutions and grow into a highly skilled software professional.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="section-container reveal">
+                <h2 class="section-title">Skills & Technologies</h2>
+                <div class="skills-grid">
+
+                    <div class="skill-category">
+                        <div class="category-header">
+                            <i class="ph ph-code"></i>
+                            <h3>Technical Skills</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="skill-name">Python & Django</span><span class="skill-bar"><span
+                                        class="fill" style="--w: 50%;"></span></span></li>
+                            <li><span class="skill-name">HTML, CSS, JS</span><span class="skill-bar"><span class="fill"
+                                        style="--w: 75%;"></span></span></li>
+                            <li><span class="skill-name">C, C++</span><span class="skill-bar"><span class="fill"
+                                        style="--w: 40%;"></span></span></li>
+                            <li><span class="skill-name">SQL (SQLite/MySQL)</span><span class="skill-bar"><span
+                                        class="fill" style="--w: 50%;"></span></span></li>
+                            <li><span class="skill-name">Bootstrap</span><span class="skill-bar"><span class="fill"
+                                        style="--w: 85%;"></span></span></li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-category">
+                        <div class="category-header">
+                            <i class="ph ph-wrench"></i>
+                            <h3>Tools</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="skill-name">Git & GitHub</span><span class="skill-bar"><span class="fill"
+                                        style="--w: 55%;"></span></span></li>
+                            <li><span class="skill-name">VS Code & PyCharm</span><span class="skill-bar"><span
+                                        class="fill" style="--w: 90%;"></span></span></li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="section-container reveal">
+                <h2 class="section-title">Projects</h2>
+
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="python">Python</button>
+                    <button class="filter-btn" data-filter="web">Web Dev</button>
+                </div>
+
+                <div class="projects-grid">
+
+                    <!-- Project 1 -->
+                    <div class="project-card" data-category="python" data-tilt data-tilt-max="10" data-tilt-speed="400"
+                        data-tilt-glare="true" data-tilt-max-glare="0.2">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <i class="ph ph-robot project-icon"></i>
+                                <h3>Nova AI Assistant Copy</h3>
+                            </div>
+                            <p class="project-desc">An advanced desktop voice assistant built with Python and PyQt5.
+                                Features task automation, system monitoring, web searching, and voice interaction.</p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">PyQt5</span>
+                                <span class="tech-tag">APIs</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-link"><i class="ph ph-github-logo"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card" data-category="web" data-tilt data-tilt-max="10" data-tilt-speed="400"
+                        data-tilt-glare="true" data-tilt-max-glare="0.2">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <i class="ph ph-calendar project-icon"></i>
+                                <h3>Event Management System</h3>
+                            </div>
+                            <p class="project-desc">A comprehensive Event management web application with data
+                                visualization, reporting, and analytics.</p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">Django</span>
+                                <span class="tech-tag">Python</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-link"><i class="ph ph-github-logo"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card" data-category="web" data-tilt data-tilt-max="10" data-tilt-speed="400"
+                        data-tilt-glare="true" data-tilt-max-glare="0.2">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <i class="ph ph-test-tube project-icon"></i>
+                                <h3>Blood Test System</h3>
+                            </div>
+                            <p class="project-desc">A robust web application to manage laboratory blood tests, maintain
+                                patient records, and generate diagnostic reports.</p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">Django</span>
+                                <span class="tech-tag">SQLite</span>
+                                <span class="tech-tag">HTML/CSS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-link"><i class="ph ph-github-logo"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card" data-category="web" data-tilt data-tilt-max="10" data-tilt-speed="400"
+                        data-tilt-glare="true" data-tilt-max-glare="0.2">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <i class="ph ph-game-controller project-icon"></i>
+                                <h3>Gaming Platform UI</h3>
+                            </div>
+                            <p class="project-desc">Designed a highly responsive and visually engaging web interface for
+                                a modern gaming platform with fluid animations.</p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-link"><i class="ph ph-github-logo"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="project-card" data-category="python" data-tilt data-tilt-max="10" data-tilt-speed="400"
+                        data-tilt-glare="true" data-tilt-max-glare="0.2">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <i class="ph ph-file-pdf project-icon"></i>
+                                <h3>PDF Image Extractor</h3>
+                            </div>
+                            <p class="project-desc">All the pages of the PDF need to be photographed at once, and the
+                                photo you want gives a rating of how much and where it matches.</p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Pillow</span>
+                                <span class="tech-tag">Tkinter</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-link"><i class="ph ph-github-logo"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6 -->
+                    <div class="project-card" data-category="web" data-tilt data-tilt-max="10" data-tilt-speed="400"
+                        data-tilt-glare="true" data-tilt-max-glare="0.2">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <i class="ph ph-browsers project-icon"></i>
+                                <h3>Interactive Portfolio</h3>
+                            </div>
+                            <p class="project-desc">A dynamic, fully responsive personal portfolio application with a
+                                modern dark theme to effectively showcase projects and skills.</p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">HTML/CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-link"><i class="ph ph-github-logo"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 7 -->
+                    <div class="project-card" data-category="python" data-tilt data-tilt-max="10" data-tilt-speed="400"
+                        data-tilt-glare="true" data-tilt-max-glare="0.2">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <i class="ph ph-robot project-icon"></i>
+                                <h3>Jarvis Virtual Assistant</h3>
+                            </div>
+                            <p class="project-desc">A personalized desktop virtual assistant featuring a graphical
+                                interface, task management, and voice-command capabilities.</p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">PyQt</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-link"><i class="ph ph-github-logo"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 8 -->
+                    <div class="project-card" data-category="web" data-tilt data-tilt-max="10" data-tilt-speed="400"
+                        data-tilt-glare="true" data-tilt-max-glare="0.2">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <i class="ph ph-shopping-bag project-icon"></i>
+                                <h3>Rantel Platform</h3>
+                            </div>
+                            <p class="project-desc">A rental platform application designed for renting
+                                apparel, featuring a secure backend API and database management.</p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">Express</span>
+                                <span class="tech-tag">SQLite</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-link"><i class="ph ph-github-logo"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 9 -->
+                    <div class="project-card" data-category="web" data-tilt data-tilt-max="10" data-tilt-speed="400"
+                        data-tilt-glare="true" data-tilt-max-glare="0.2">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <i class="ph ph-buildings project-icon"></i>
+                                <h3>Corporate Web Template</h3>
+                            </div>
+                            <p class="project-desc">A comprehensive multi-page responsive corporate website template
+                                featuring modern design aesthetics and interactive UI components.</p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS/SASS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-link"><i class="ph ph-github-logo"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 10 -->
+                    <div class="project-card" data-category="python" data-tilt data-tilt-max="10" data-tilt-speed="400"
+                        data-tilt-glare="true" data-tilt-max-glare="0.2">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <i class="ph ph-trend-up project-icon"></i>
+                                <h3>Algo Trading Bot</h3>
+                            </div>
+                            <p class="project-desc">An advanced algorithmic trading and scalping bot leveraging
+                                TensorFlow machine learning models to analyze market trends.</p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">TensorFlow</span>
+                                <span class="tech-tag">ML</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-link"><i class="ph ph-github-logo"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Achievements Section -->
+        <section id="education" class="section">
+            <div class="section-container reveal">
+                <div class="split-layout">
+
+                    <div class="layout-column">
+                        <h2 class="section-title">Education</h2>
+                        <ul class="achievement-list">
+                            <li>
+                                <i class="ph-fill ph-graduation-cap"></i>
+                                <span><strong>Bachelor in ICT</strong> - Gokul Global University, Siddhpur <span
+                                        class="year" style="margin-left: 0.5rem; padding: 0.1rem 0.4rem;">Expected
+                                        2027</span></span>
+                            </li>
+                            <li>
+                                <i class="ph-fill ph-graduation-cap"></i>
+                                <span><strong>Diploma in ICT</strong> - Gokul Global University</span>
+                            </li>
+                            <li>
+                                <i class="ph-fill ph-graduation-cap"></i>
+                                <span><strong>12th (HSC)</strong> - Gokul Public School</span>
+                            </li>
+                            <li>
+                                <i class="ph-fill ph-graduation-cap"></i>
+                                <span><strong>10th (SSC)</strong> - Shree Saraswati Vidhyalaya</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="layout-column">
+                        <h2 class="section-title">Achievements</h2>
+                        <ul class="achievement-list">
+                            <li>
+                                <i class="ph-fill ph-check-circle"></i>
+                                <span>Completed <strong>C and C++ training</strong> from Global Computer Centre.</span>
+                            </li>
+                            <li>
+                                <i class="ph-fill ph-check-circle"></i>
+                                <span>Participated in project presentation at <strong>Ganpat University</strong>.</span>
+                            </li>
+                            <li>
+                                <i class="ph-fill ph-check-circle"></i>
+                                <span>Completed <strong>Python Django training</strong> from Brainy Beam Technologies
+                                    Pvt. Ltd.</span>
+                            </li>
+                        </ul>
+
+                        <h2 class="section-title mt-xl">Languages</h2>
+                        <div class="languages-flex">
+                            <span class="lang-tag">English</span>
+                            <span class="lang-tag">Hindi</span>
+                            <span class="lang-tag">Gujarati</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="section-container reveal">
+                <h2 class="section-title text-center">Get In Touch</h2>
+                <p class="contact-subtitle text-center">I'm currently looking for new opportunities. Whether you have a
+                    question or just want to say hi, I'll try my best to get back to you!</p>
+
+                <div class="contact-split">
+                    <div class="contact-cards contact-column">
+                        <a href="mailto:sutharakshay019@gmail.com" class="contact-card">
+                            <div class="contact-icon-wrapper"><i class="ph ph-envelope-simple"></i></div>
+                            <h3>Email</h3>
+                            <p>sutharakshay019@gmail.com</p>
+                        </a>
+
+                        <a href="https://github.com/akshaymsuthar" target="_blank" rel="noopener noreferrer"
+                            class="contact-card">
+                            <div class="contact-icon-wrapper"><i class="ph ph-github-logo"></i></div>
+                            <h3>GitHub</h3>
+                            <p>akshaymsuthar</p>
+                        </a>
+
+                        <div class="contact-card">
+                            <div class="contact-icon-wrapper"><i class="ph ph-map-pin"></i></div>
+                            <h3>Location</h3>
+                            <p>Siddhpur, Gujarat</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container contact-column">
+                        <form class="contact-form" action="#" id="contact-form">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Your message here..."
+                                    required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary submit-btn">Send Message <i
+                                    class="ph ph-paper-plane-right"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; <span id="year"></span> Akshay Suthar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Go to top">
+        <i class="ph ph-arrow-up"></i>
+    </button>
+
+    <!-- Toast Notifications Container -->
+    <div id="toast-container"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
